@@ -10,7 +10,7 @@ struct identificacao{
 	int idade[tfv];
 };
 
-int cabecalho(void){ // recebe "op" como int e não retorna valor
+int cabecalho(void){ // recebe "op" como int e nï¿½o retorna valor
 	int op;
 	printf("1 - Cadastro:\n");
 	printf("0 - Sair:\n");
@@ -20,7 +20,7 @@ int cabecalho(void){ // recebe "op" como int e não retorna valor
 
 int cadastro(int id[tfv], char nome[tfv][tfn], int idade[tfv], int i){ // recebe valores inteiros (id, idade) e retorna os valores
 	if(i == tfv){
-		printf("Sem espaço!\n");
+		printf("Sem espaï¿½o!\n");
 		return i;
 	}
 	else{
@@ -50,7 +50,7 @@ int main(){
 				i = cadastro(ide.id, ide.nome, ide.idade, i);
 				break;
 			default:
-				printf("Opção inválida!\n");
+				printf("OpÃ§Ã£o invÃ¡lida!\n");
 				break;
 		}
 		op = cabecalho();
