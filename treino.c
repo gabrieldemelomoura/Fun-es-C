@@ -10,7 +10,7 @@ struct identificacao{
 	int idade[tfv];
 };
 
-int cabecalho(void){ // recebe "op" como int e n�o retorna valor
+int cabecalho(void){ // recebe "op" como int e nao retorna valor
 	int op;
 	printf("1 - Cadastro:\n");
 	printf("0 - Sair:\n");
